@@ -1,0 +1,52 @@
+# profile.yaml v0.x — empty skeleton
+version: 0.1.0
+last_updated: YYYY-MM-DD
+status: draft                # draft | locked
+frozen_at: null
+
+baseline:
+  height_cm: null
+  weight_kg: null
+  measurements: { bust: null, waist: null, hip: null }
+  shoe_size: null
+  body_type: ""
+  skin_tone: ""
+  face_shape: ""
+
+hair:
+  length_cm: null
+  color: ""
+  texture: ""
+  bangs: false
+  part: ""
+
+features:
+  eyebrows: ""
+  eyes: ""
+  pupils: ""
+  nose: ""
+  lips: ""
+
+markers:
+  - { type: "", location: "", color: "" }     # at least one required
+
+makeup_gradient:
+  L0_skin: ""
+  L1_default: ""
+  L2_full: ""
+  L3_extreme: ""
+
+default_outfit:
+  inner: ""
+  top: ""
+  bottom: ""
+  legs: ""
+  shoes: ""
+  jewelry: []
+
+seasonal:
+  spring_summer: ""
+  autumn_winter: ""
+
+owner_tunable:                # expanded in Phase 4
+  tiers: [A_formal, B_default, C_home, D_extreme]
