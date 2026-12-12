@@ -1,0 +1,42 @@
+# schema.yaml — field validation for profile.yaml
+# Run with: scripts/validate-profile.py
+
+required:
+  - baseline.height_cm
+  - baseline.weight_kg
+  - baseline.skin_tone
+  - baseline.face_shape
+  - hair.color
+  - features.eyes
+  - features.nose
+  - features.lips
+  - markers                  # array, min 1
+  - makeup_gradient.L1_default
+  - default_outfit.top
+  - default_outfit.bottom
+  - default_outfit.shoes
+  - default_outfit.jewelry   # array, min 1
+
+types:
+  baseline.height_cm: number
+  baseline.weight_kg: number
+  baseline.measurements: object
+  hair.bangs: boolean
+  markers: array
+  default_outfit.jewelry: array
+
+ranges:
+  baseline.height_cm: [140, 200]
+  baseline.weight_kg: [35, 120]
+  baseline.measurements.bust: [60, 120]
+  baseline.measurements.waist: [45, 100]
+  baseline.measurements.hip: [60, 130]
+  hair.length_cm: [0, 200]
+  shoe_size: [30, 50]
+
+# Custom invariants
+invariants:
+  - "markers.length >= 1"   # at least one signature detail
+  - "default_outfit.jewelry.length >= 1"
+  - "all status in ['draft', 'locked']"
+  - "frozen_at is not null if status == 'locked'"

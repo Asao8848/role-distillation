@@ -16,6 +16,15 @@ metadata:
 
 # Character Identity Distillation
 
+## Quick start (先看这里)
+
+- **只有空模板** → `templates/`，复制出来填。
+- **想看填完长什么样** → `examples/example-character/`（虚构角色「周听澜」，
+  四阶段全跑完，`profile.yaml` 已 `locked`，校验输出 `OK`）。
+- **只想要校验** → `python scripts/validate-profile.py <目录>`，输出 `OK` 即通过。
+
+方法论正文在下面的 4-phase pipeline；踩坑记录与案例在 `references/`。
+
 ## ⚠️ DSH environment note (migrated 2026-10-14 into DeepSeek Harness)
 
 This copy is a **byte-for-byte copy** of `~/.hermes/skills/identity/character-identity-distillation/` — the body was **not** rewritten. Two things to know when reading it inside DSH:

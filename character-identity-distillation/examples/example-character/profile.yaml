@@ -1,0 +1,55 @@
+# profile.yaml — 示例角色「周听澜」 · 已完成档（status: locked）
+#
+# 这是一份**示范用**的完整档案：所有数值都是虚构的，用来展示
+# 四阶段管线跑完之后的「成品形状」。不要拿这里的人当真人。
+version: 1.0.0
+last_updated: 2026-12-12
+status: locked
+frozen_at: 2026-12-12
+
+baseline:
+  height_cm: 168
+  weight_kg: 50
+  measurements: { bust: 86, waist: 62, hip: 89 }
+  shoe_size: 37
+  body_type: 纤细偏瘦，肩线平，腰短腿长
+  skin_tone: 冷白偏哑光，血管偏蓝
+  face_shape: 鹅蛋脸偏小，下颌线收得干净
+
+hair:
+  length_cm: 62
+  color: 自然黑，无染
+  texture: 直发，发尾微卷
+  bangs: false
+  part: 中分
+
+features:
+  eyebrows: 细长微弧，眉尾略淡
+  eyes: 内双杏眼，眼尾平直不挑
+  pupils: 深棕
+  nose: 鼻梁细直，鼻头小
+  lips: 薄唇，唇角微翘
+
+markers:
+  - { type: mole, location: 左眼尾外下方约1cm, color: 浅褐 }
+
+makeup_gradient:
+  L0_skin: 素颜，唇色偏淡，眉尾自然散
+  L1_default: 薄底妆+淡眉+豆沙唇
+  L2_full: 立体底妆+内眼线+大地色眼影+正红唇
+  L3_extreme: 全妆加强，冷调眼影，深色唇，轮廓修容
+
+default_outfit:
+  inner: 白色真丝吊带
+  top: 米白细针织开衫
+  bottom: 深灰直筒西裤
+  legs: 裸
+  shoes: 黑色尖头平底鞋
+  jewelry: [细银锁骨链, 小颗珍珠耳钉]
+
+seasonal:
+  spring_summer: 开衫换薄棉麻短袖，西裤换浅卡其色
+  autumn_winter: 开衫换羊毛，外搭驼色长大衣
+
+owner_tunable:
+  tiers: [A_formal, B_default, C_home, D_extreme]
